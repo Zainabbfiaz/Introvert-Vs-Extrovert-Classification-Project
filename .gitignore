@@ -1,0 +1,16 @@
+# Competition data is NOT committed (download it from Kaggle, see README)
+data/
+*.csv
+*.zip
+
+# Kaggle credentials must never be committed
+kaggle.json
+.kaggle/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
